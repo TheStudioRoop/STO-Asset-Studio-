@@ -1,0 +1,56 @@
+# Visual Studio and .NET build output
+.vs/
+bin/
+obj/
+artifacts/
+publish/
+release/
+TestResults/
+*.user
+*.suo
+*.cache
+*.pdb
+
+# Local packages and generated archives
+packages/
+*.nupkg
+*.snupkg
+*.zip
+
+# Locally supplied third-party tools. Public source builds work without them.
+Tools/**/*.exe
+Tools/**/*.dll
+Tools/**/*.config
+Tools/Noesis/**
+Tools/MsetDecompiler/**
+!Tools/Noesis/README.md
+!Tools/MsetDecompiler/README.md
+
+# Optional local theme art. Do not commit extracted or derivative game artwork.
+Assets/*.png
+Assets/Local/
+!Assets/Public/
+!Assets/Public/*.png
+
+# Extracted or converted game content
+*.hogg
+*.mset
+*.wtex
+*.htex
+*.dds
+*.tga
+*.raw_3d
+ConvertedModels/
+TexturePreviewCache/
+STOExtract/
+STOTextures/
+
+# Machine-local configuration
+texture-library.json
+model-texture-assignments.json
+*.local.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

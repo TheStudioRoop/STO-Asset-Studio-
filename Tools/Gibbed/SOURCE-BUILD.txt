@@ -1,0 +1,26 @@
+Gibbed.Cryptic.Unpack - source build provenance
+
+Source: https://github.com/gibbed/Gibbed.Cryptic
+Commit: 32c0b9944e161fecb66e2a45aef33e4f33abf33b
+Configuration: Release
+Target framework: .NET Framework 4.8
+Built: 2026-08-07
+
+The Nexus v144 mirror was not used because Nexus quarantined file 471 and
+reported that it was not available for download while virus scanning was in
+progress. This build was compiled locally from Gibbed's public source instead.
+
+Static review of the unpacker dependency path found no networking, process
+launching, registry access, native imports, or delete operations. Microsoft
+Defender signature 1.457.39.0 scanned the build folder on 2026-08-07 and
+reported no matching detections. The locally compiled assemblies are unsigned.
+
+Runtime file SHA-256 hashes:
+Gibbed.Cryptic.Unpack.exe        EB7704949A25C80D39AA5A258668C05E90130FDD53D20471F8D4F2287B619B08
+Gibbed.Cryptic.Unpack.exe.config 051099983B896673909E01A1F631B6652ABB88DA95C9F06F3EFEF4BE033091FA
+Gibbed.Cryptic.FileFormats.dll   18F10E6C58BC27CB0BA538E821CBC7B7BD6BD03E16A500FE74D40ED9D2F0B6D5
+Gibbed.Cryptic.Grammars.dll      4D9D76229338B21750604A356519C22A6ED46FEADA1460B2E6C5AF1458D5836B
+Gibbed.IO.dll                    F6B03339902F76A01DDEB2208BCB401094D9A6E826ADADCE1921335B06E4543F
+ICSharpCode.SharpZipLib.dll      C287E9B07A8251828F35914364C89A37DB606B0C1D64457F9EB8FA2258F0DEE3
+Irony.dll                        E5D7EBD5B340296A27E73305D3EA4116B8410D9DBD9DF90BC48274717F1A8699
+NDesk.Options.dll                BDF904DDE3F92E1E6BDE5795A6CB7061B8AE4D9F7632D9FB0330A6ACDAEDC03E

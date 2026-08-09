@@ -1,0 +1,108 @@
+<Window x:Class="STOAzerothStudio.TextureLibraryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Texture Library Setup — STO Asset Studio"
+        Width="1100" Height="720" MinWidth="940" MinHeight="620"
+        WindowStartupLocation="CenterOwner"
+        Background="{DynamicResource BgBrush}"
+        Foreground="{DynamicResource TextBrush}">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="{DynamicResource LcarsGoldBrush}" CornerRadius="{DynamicResource PanelCornerRadius}" Padding="18,11">
+            <StackPanel>
+                <TextBlock Text="TEXTURE LIBRARY SETUP" Foreground="{DynamicResource HeaderTextBrush}"
+                           FontSize="21" FontWeight="Bold"/>
+                <TextBlock Text="Extract texture.hogg, texture2.hogg, and texture3.hogg without modifying the STO installation."
+                           Foreground="{DynamicResource HeaderTextBrush}" FontWeight="Bold" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Row="1" Margin="0,12,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="220"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="110"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Text="STO PIGGS FOLDER" VerticalAlignment="Center" FontWeight="Bold"/>
+            <TextBox x:Name="ArchiveDirectoryTextBox" Grid.Column="1" Height="38" Margin="8,0"/>
+            <Button Grid.Column="2" Content="BROWSE" Click="BrowseArchives_Click"
+                    Style="{StaticResource LcarsPurpleButton}" Margin="0"/>
+        </Grid>
+
+        <Grid Grid.Row="2" Margin="0,8,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="220"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="110"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Text="EXTRACTION FOLDER" VerticalAlignment="Center" FontWeight="Bold"/>
+            <TextBox x:Name="ExtractionDirectoryTextBox" Grid.Column="1" Height="38" Margin="8,0"/>
+            <Button Grid.Column="2" Content="BROWSE" Click="BrowseExtraction_Click"
+                    Style="{StaticResource LcarsPurpleButton}" Margin="0"/>
+        </Grid>
+
+        <Grid Grid.Row="3" Margin="0,8,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="220"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="110"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Text="GIBBED EXTRACTOR" VerticalAlignment="Center" FontWeight="Bold"/>
+            <TextBox x:Name="ToolPathTextBox" Grid.Column="1" Height="38" Margin="8,0"/>
+            <Button Grid.Column="2" Content="BROWSE" Click="BrowseTool_Click"
+                    Style="{StaticResource LcarsPurpleButton}" Margin="0"/>
+        </Grid>
+
+        <Grid Grid.Row="4" Margin="0,12,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="8"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="8"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="8"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Button x:Name="ValidateButton" Content="VALIDATE" Click="Validate_Click"
+                    Style="{StaticResource LcarsBlueButton}" Margin="0"/>
+            <Button x:Name="ExtractButton" Grid.Column="2" Content="EXTRACT ALL" Click="Extract_Click"
+                    Style="{StaticResource LcarsBurntOrangeButton}" Margin="0"/>
+            <Button x:Name="CancelButton" Grid.Column="4" Content="CANCEL" Click="Cancel_Click"
+                    Style="{StaticResource LcarsAmberButton}" Margin="0" IsEnabled="False"/>
+            <Button x:Name="ReindexButton" Grid.Column="6" Content="REBUILD INDEX" Click="Reindex_Click"
+                    Style="{StaticResource LcarsPurpleButton}" Margin="0"/>
+        </Grid>
+
+        <Border Grid.Row="5" Margin="0,12,0,0" Background="{DynamicResource PanelBrush}"
+                BorderBrush="{DynamicResource LcarsBlueBrush}" BorderThickness="2" CornerRadius="{DynamicResource PanelCornerRadius}">
+            <Grid Margin="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <ProgressBar x:Name="ExtractionProgressBar" Height="18" Minimum="0" Maximum="3"/>
+                <TextBox x:Name="LogTextBox" Grid.Row="1" Margin="0,10,0,0" IsReadOnly="True"
+                         TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="6" Margin="0,12,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="180"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock x:Name="StatusTextBlock" VerticalAlignment="Center" FontWeight="Bold"/>
+            <Button Grid.Column="1" Content="CLOSE" Click="Close_Click"
+                    Style="{StaticResource LcarsBlueButton}" Margin="0"/>
+        </Grid>
+    </Grid>
+</Window>
